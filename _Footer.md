@@ -1,0 +1,2 @@
+***
+Footer del wiki
